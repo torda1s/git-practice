@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 40px;
+    background-color: #25282b;
+    font-family: Arial, sans-serif;
+}
+
+.resume-header {
+    background-color: #62616d;
+    color: white;
+    padding: 30px 40px;
+    text-align: right;
+}
+
+.initials {
+    margin: 0 0 20px;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 6px;
+}
+
+.resume-header h1 {
+    margin: 0;
+    padding: 20px 0;
+    border-top: 1px solid #aaa9b1;
+    border-bottom: 1px solid #aaa9b1;
+    font-size: 36px;
+    font-weight: normal;
+}
+.resume-content {
+    display: flex
+}
+.sidebar {
+    width: 30%;
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: gray;
+    color: white;
+}
+.main-content {
+    width: 70%;
+    padding: 30 px;
+    box-sizing: border-box;
+    background-color: rgb(32, 32, 32);
+    color: white;
+}
+.avatar {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 30px;
+}
+h2 {
+    border-bottom: 1px solid #999;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+h3 {
+    margin-bottom: 5px;
+}
+.sidebar p {
+    margin-top:0;
+}
